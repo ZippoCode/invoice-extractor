@@ -1,0 +1,349 @@
+{
+  "a1_acme_example.pdf": {
+    "supplier": "Acme Example Supplies Ltd",
+    "number": "INV-2026-0142",
+    "date": "2026-03-14",
+    "currency": "USD",
+    "net": "614.10",
+    "vat": "49.13",
+    "total": "663.23",
+    "vat_rate": "8",
+    "lines": [
+      {
+        "description": "Wireless mouse",
+        "quantity": "4",
+        "unit_price": "24.90",
+        "amount": "99.60"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "2",
+        "unit_price": "189.00",
+        "amount": "378.00"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "3",
+        "unit_price": "45.50",
+        "amount": "136.50"
+      }
+    ],
+    "status": "OK"
+  },
+  "a2_acme_example.pdf": {
+    "supplier": "Acme Example Supplies Ltd",
+    "number": "INV-2026-0187",
+    "date": "2026-04-02",
+    "currency": "USD",
+    "net": "1752.45",
+    "vat": "140.20",
+    "total": "1892.65",
+    "vat_rate": "8",
+    "lines": [
+      {
+        "description": "27-inch monitor",
+        "quantity": "5",
+        "unit_price": "219.99",
+        "amount": "1099.95"
+      },
+      {
+        "description": "HDMI cable 2m",
+        "quantity": "10",
+        "unit_price": "8.75",
+        "amount": "87.50"
+      },
+      {
+        "description": "Ergonomic keyboard",
+        "quantity": "5",
+        "unit_price": "74.00",
+        "amount": "370.00"
+      },
+      {
+        "description": "On-site setup (hours)",
+        "quantity": "3",
+        "unit_price": "65.00",
+        "amount": "195.00"
+      }
+    ],
+    "status": "OK"
+  },
+  "b1_fittizia_forniture.pdf": {
+    "supplier": "Fittizia Forniture S.r.l.",
+    "number": "2026/0315",
+    "date": "2026-03-21",
+    "currency": "EUR",
+    "net": "727.40",
+    "vat": "160.03",
+    "total": "887.43",
+    "vat_rate": "22",
+    "lines": [
+      {
+        "description": "Risma carta A4 80g",
+        "quantity": "40",
+        "unit_price": "4.35",
+        "amount": "174.00"
+      },
+      {
+        "description": "Toner stampante laser",
+        "quantity": "6",
+        "unit_price": "78.90",
+        "amount": "473.40"
+      },
+      {
+        "description": "Raccoglitori ad anelli",
+        "quantity": "25",
+        "unit_price": "3.20",
+        "amount": "80.00"
+      }
+    ],
+    "status": "OK"
+  },
+  "b2_fittizia_forniture.pdf": {
+    "supplier": "Fittizia Forniture S.r.l.",
+    "number": "2026/0402",
+    "date": "2026-05-08",
+    "currency": "EUR",
+    "net": "6525.00",
+    "vat": "1435.50",
+    "total": "7960.50",
+    "vat_rate": "22",
+    "lines": [
+      {
+        "description": "Sedia ergonomica da ufficio",
+        "quantity": "4",
+        "unit_price": "1249.00",
+        "amount": "4996.00"
+      },
+      {
+        "description": "Scrivania regolabile",
+        "quantity": "2",
+        "unit_price": "689.50",
+        "amount": "1379.00"
+      },
+      {
+        "description": "Consulenza allestimento (ore)",
+        "quantity": "2.5",
+        "unit_price": "60.00",
+        "amount": "150.00"
+      }
+    ],
+    "status": "OK"
+  },
+  "b3_fittizia_forniture.pdf": {
+    "supplier": "Fittizia Forniture S.r.l.",
+    "number": "2026/0518",
+    "date": "2026-09-12",
+    "currency": "EUR",
+    "net": "2248.00",
+    "vat": "451.60",
+    "total": "2699.60",
+    "vat_rate": null,
+    "lines": [
+      {
+        "description": "Macchina caffe professionale",
+        "quantity": "1",
+        "unit_price": "1890.00",
+        "amount": "1890.00"
+      },
+      {
+        "description": "Caffe in grani 1kg",
+        "quantity": "20",
+        "unit_price": "14.50",
+        "amount": "290.00"
+      },
+      {
+        "description": "Zucchero in bustine (conf.)",
+        "quantity": "10",
+        "unit_price": "6.80",
+        "amount": "68.00"
+      }
+    ],
+    "status": "OK"
+  },
+  "c1_example_widgets.pdf": {
+    "supplier": "Example Widgets Co.",
+    "number": "EW-1001",
+    "date": "2026-03-14",
+    "currency": "GBP",
+    "net": "926.50",
+    "vat": "185.30",
+    "total": "1111.80",
+    "vat_rate": "20",
+    "lines": [
+      {
+        "description": "Website maintenance (hours)",
+        "quantity": "7.5",
+        "unit_price": "85.00",
+        "amount": "637.50"
+      },
+      {
+        "description": "Hosting plan - annual",
+        "quantity": "1",
+        "unit_price": "240.00",
+        "amount": "240.00"
+      },
+      {
+        "description": "SSL certificate",
+        "quantity": "1",
+        "unit_price": "49.00",
+        "amount": "49.00"
+      }
+    ],
+    "status": "OK"
+  },
+  "c2_example_widgets.pdf": {
+    "supplier": "Example Widgets Co.",
+    "number": "EW-1017",
+    "date": "2026-06-30",
+    "currency": "GBP",
+    "net": "2550.00",
+    "vat": "510.00",
+    "total": "3060.00",
+    "vat_rate": "20",
+    "lines": [
+      {
+        "description": "Logo redesign",
+        "quantity": "1",
+        "unit_price": "1200.00",
+        "amount": "1200.00"
+      },
+      {
+        "description": "Brand guidelines document",
+        "quantity": "1",
+        "unit_price": "650.00",
+        "amount": "650.00"
+      },
+      {
+        "description": "Social media templates",
+        "quantity": "12",
+        "unit_price": "35.00",
+        "amount": "420.00"
+      },
+      {
+        "description": "Revision rounds (hours)",
+        "quantity": "4",
+        "unit_price": "70.00",
+        "amount": "280.00"
+      }
+    ],
+    "status": "OK"
+  },
+  "c3_example_widgets.pdf": {
+    "supplier": "Example Widgets Co.",
+    "number": "EW-1032",
+    "date": "2026-10-05",
+    "currency": "GBP",
+    "net": "2580.00",
+    "vat": "516.00",
+    "total": "3096.00",
+    "vat_rate": "20",
+    "lines": [
+      {
+        "description": "Annual support contract, including monthly reports",
+        "quantity": "1",
+        "unit_price": "1800.00",
+        "amount": "1800.00"
+      },
+      {
+        "description": "Training workshop (half day)",
+        "quantity": "2",
+        "unit_price": "450.00",
+        "amount": "900.00"
+      },
+      {
+        "description": "Loyalty discount",
+        "quantity": "1",
+        "unit_price": "-120.00",
+        "amount": "-120.00"
+      }
+    ],
+    "status": "OK"
+  },
+  "x1_wrong_subtotal.pdf": {
+    "supplier": "Acme Example Supplies Ltd",
+    "number": "INV-2026-0199",
+    "date": "2026-04-20",
+    "currency": "USD",
+    "net": "759.00",
+    "vat": "60.72",
+    "total": "819.72",
+    "vat_rate": "8",
+    "lines": [
+      {
+        "description": "Webcam HD",
+        "quantity": "6",
+        "unit_price": "59.00",
+        "amount": "354.00"
+      },
+      {
+        "description": "Headset with microphone",
+        "quantity": "6",
+        "unit_price": "42.50",
+        "amount": "255.00"
+      }
+    ],
+    "status": "MISMATCH"
+  },
+  "x2_wrong_total.pdf": {
+    "supplier": "Fittizia Forniture S.r.l.",
+    "number": "2026/0420",
+    "date": "2026-06-03",
+    "currency": "EUR",
+    "net": "721.70",
+    "vat": "158.77",
+    "total": "862.47",
+    "vat_rate": "22",
+    "lines": [
+      {
+        "description": "Monitor 24 pollici",
+        "quantity": "3",
+        "unit_price": "189.00",
+        "amount": "567.00"
+      },
+      {
+        "description": "Tastiera e mouse wireless",
+        "quantity": "3",
+        "unit_price": "36.90",
+        "amount": "110.70"
+      },
+      {
+        "description": "Cavo di rete 5m",
+        "quantity": "11",
+        "unit_price": "4.00",
+        "amount": "44.00"
+      }
+    ],
+    "status": "MISMATCH"
+  },
+  "x3_duplicate_of_a1.pdf": {
+    "supplier": "Acme Example Supplies Ltd",
+    "number": "INV-2026-0142",
+    "date": "2026-03-14",
+    "currency": "USD",
+    "net": "614.10",
+    "vat": "49.13",
+    "total": "663.23",
+    "vat_rate": "8",
+    "lines": [
+      {
+        "description": "Wireless mouse",
+        "quantity": "4",
+        "unit_price": "24.90",
+        "amount": "99.60"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": "2",
+        "unit_price": "189.00",
+        "amount": "378.00"
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": "3",
+        "unit_price": "45.50",
+        "amount": "136.50"
+      }
+    ],
+    "status": "DUPLICATE"
+  }
+}
