@@ -1,0 +1,27 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - name: Sample data is up to date with the generator
+        run: |
+          python scripts/generate_samples.py
+          git diff --exit-code samples/expected.json
+      - run: pytest -q
+      - name: CLI smoke test
+        run: invoice-extract samples -o output.xlsx
